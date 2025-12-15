@@ -1,0 +1,10 @@
+services:
+  eventmaster:
+    image: ghcr.io/d4t4l0r3/eventmaster:latest
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    restart: unless-stopped
+    ports:
+      - 4173:4173
+      - 3000:3000
